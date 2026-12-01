@@ -8,7 +8,7 @@
 ## 2. Estrutura (ordem das seções)
 1. Topbar branca flutuante: logo, selo OAB/SP e CTA
 2. Hero azul-marinho: chamada "Advogado Trabalhista em SP", H1, subtítulo, CTA, foto recortada e faixa animada com as áreas
-3. Situações: carrossel com 5 cards (demissão/verbas, rescisão indireta, horas extras, sem carteira, acidente)
+3. Situações: carrossel com 9 cards (demissão/verbas, rescisão indireta, horas extras, intervalo, sem carteira, insalubridade/periculosidade, assédio moral, acidente, doença do trabalho). Os 4 novos foram pedidos pelo cliente em 01/12/2026.
 4. Comparativo (preto): pedir demissão sem orientação × com orientação, que responde à objeção "medo de perder direitos"
 5. Na avaliação inicial: 3 colunas (análise, irregularidades, caminhos)
 6. Como funciona: 3 passos
